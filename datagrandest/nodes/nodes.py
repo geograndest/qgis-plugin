@@ -2,8 +2,24 @@
 
 import os
 
-from datagrandest.utils.plugin_globals import PluginGlobals
-from datagrandest.utils.plugin_icons import PluginIcons
+from qgis.core import QgsDataSourceUri
+
+from ..utils.plugin_globals import PluginGlobals
+from ..utils.plugin_icons import PluginIcons
+
+
+def build_wfs_uri(service_url, feature_type_name, wfs_version, layer_srs, filter=None):
+    """
+    Build the URI expected by the QGIS WFS provider.
+    """
+    uri = QgsDataSourceUri()
+    uri.setParam("url", service_url)
+    uri.setParam("typename", feature_type_name)
+    uri.setParam("version", wfs_version)
+    uri.setParam("srsname", layer_srs)
+    if filter:
+        uri.setParam("filter", filter)
+    return uri.uri(False)
 
 
 class FavoritesTreeNode:
@@ -403,26 +419,17 @@ class WfsFeatureTypeTreeNode(FavoritesTreeNode):
         This dictionary is used by the run_add_to_map_action and layerMimeData methods.
         """
 
-        first_param_prefix = "?"
-        if "?" in self.service_url:
-            first_param_prefix = "&"
-
-        uri = u"{}{}SERVICE=WFS&VERSION={}&REQUEST=GetFeature&TYPENAME={}&SRSNAME={}".format(
-            self.service_url,
-            first_param_prefix,
-            self.wfs_version,
-            self.feature_type_name,
-            self.layer_srs,
-        )
-
-        if self.filter:
-            uri += "&Filter={}".format(self.filter)
-
         qgis_layer_uri_details = {
             "type": "vector",
             "provider": "WFS",
             "title": self.title,
-            "uri": uri,
+            "uri": build_wfs_uri(
+                self.service_url,
+                self.feature_type_name,
+                self.wfs_version,
+                self.layer_srs,
+                self.filter,
+            ),
         }
 
         return qgis_layer_uri_details
@@ -489,26 +496,17 @@ class WfsFeatureTypeFilterTreeNode(FavoritesTreeNode):
         if self.parent_node is None:
             return None
 
-        first_param_prefix = "?"
-        if "?" in self.parent_node.service_url:
-            first_param_prefix = "&"
-
-        uri = u"{}{}SERVICE=WFS&VERSION={}&REQUEST=GetFeature&TYPENAME={}&SRSNAME={}".format(
-            self.parent_node.service_url,
-            first_param_prefix,
-            self.parent_node.wfs_version,
-            self.parent_node.feature_type_name,
-            self.parent_node.layer_srs,
-        )
-
-        if self.filter:
-            uri += "&Filter={}".format(self.filter)
-
         qgis_layer_uri_details = {
             "type": "vector",
             "provider": "WFS",
             "title": self.title,
-            "uri": uri,
+            "uri": build_wfs_uri(
+                self.parent_node.service_url,
+                self.parent_node.feature_type_name,
+                self.parent_node.wfs_version,
+                self.parent_node.layer_srs,
+                self.filter,
+            ),
         }
 
         return qgis_layer_uri_details

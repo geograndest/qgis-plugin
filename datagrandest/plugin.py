@@ -1,16 +1,17 @@
 # -*- coding: utf-8 -*-
 
-from qgis.PyQt.QtWidgets import QAction, QMenu
+from qgis.PyQt.QtGui import QAction
+from qgis.PyQt.QtWidgets import QMenu
 from qgis.PyQt.QtCore import Qt
 
 import os.path
 
-from datagrandest.utils.plugin_globals import PluginGlobals
-from datagrandest.gui.dock import DockWidget
-from datagrandest.gui.about_box import AboutBox
-from datagrandest.gui.param_box import ParamBox
-from datagrandest.nodes.tree_node_factory import TreeNodeFactory
-from datagrandest.nodes.tree_node_factory import download_tree_config_file
+from .utils.plugin_globals import PluginGlobals
+from .gui.dock import DockWidget
+from .gui.about_box import AboutBox
+from .gui.param_box import ParamBox
+from .nodes.tree_node_factory import TreeNodeFactory
+from .nodes.tree_node_factory import download_tree_config_file
 
 
 class SimpleAccessPlugin:
@@ -67,7 +68,7 @@ class SimpleAccessPlugin:
         # Create a dockable panel with a tree of resources
         self.dock = DockWidget()
         self.dock.set_tree_content(self.ressources_tree)
-        self.iface.addDockWidget(Qt.RightDockWidgetArea, self.dock)
+        self.iface.addDockWidget(Qt.DockWidgetArea.RightDockWidgetArea, self.dock)
 
     def createPluginMenu(self):
         """
@@ -103,17 +104,19 @@ class SimpleAccessPlugin:
         Shows the About box
         """
         dialog = AboutBox(self.iface.mainWindow())
-        dialog.exec_()
+        dialog.exec()
 
     def paramMenuTriggered(self):
         """
         Shows the Param box
         """
         dialog = ParamBox(self.iface.mainWindow(), self.dock)
-        dialog.exec_()
+        dialog.exec()
 
     def unload(self):
         """
-        Removes the plugin menu
+        Removes the plugin menu and the dock widget
         """
+        self.iface.removeDockWidget(self.dock)
         self.iface.pluginMenu().removeAction(self.plugin_menu.menuAction())
+        self.dock = None

@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 
 import os
-from datagrandest.utils.singleton import Singleton
+from .singleton import Singleton
 from qgis.PyQt.QtCore import QSettings
 
 
@@ -14,7 +14,7 @@ class PluginGlobals:
 
     # Plugin infos
     PLUGIN_TAG = u"DataGrandEst"
-    PLUGIN_VERSION = u"2.3"
+    PLUGIN_VERSION = u"3.1"
     PLUGIN_SOURCE_REPOSITORY = u"https://github.com/geograndest/qgis-plugin"
 
     # Tree nodes types

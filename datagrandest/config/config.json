@@ -156,7 +156,7 @@
               "title": "Dates d’acquisition des images aériennes",
               "description": "Les dates d’acquisitions des photographies aériennes varient en fonction des département",
               "type": "wfs_feature_type",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=1718807793060-1",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/1718807793060-1",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/geograndest/wfs",
                 "name": "geograndest:communes_date_acquisition_orthophoto",
@@ -181,7 +181,7 @@
             {
               "title": "Occupation du sol 2021 - Département 08 Ardennes",
               "description": "Occupation du sol 2021 à Grande Echelle - Département 08 Ardennes",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d08",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D08",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -203,7 +203,7 @@
             {
               "title": "Occupation du sol 2021 - Département 10 l'Aube",
               "description": "Occupation du sol 2021 à Grande Echelle - Département 10 de l'Aube",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d10",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D10",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -225,7 +225,7 @@
             {
               "title": "Occupation du sol 2021 - Département 51 Marne",
               "description": "Occupation du sol 2021 à Grande Echelle - Département 51 Marne",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d51",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D51",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -247,7 +247,7 @@
             {
               "title": "Occupation du sol 2021 - Département 52 Haute-Marne",
               "description": "Occupation du sol 2021 à Grande Echelle - Département 52 Haute-Marne",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d52",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D52",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -269,7 +269,7 @@
             {
               "title": "Occupation du sol 2021 - Département 54 Meurthe-et-Moselle",
               "description": "Occupation du sol 2021 à Grande Echelle - Département 54 Meurthe-et-Moselle",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d54",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D54",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -291,7 +291,7 @@
             {
               "title": "Occupation du sol 2021 - Département 55 Meuse",
               "description": "Occupation du sol 2021 à Grande Echelle - Département 55 Meuse",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d55",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D55",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -313,7 +313,7 @@
             {
               "title": "Occupation du sol 2021 - Département 57 Moselle",
               "description": "Occupation du sol 2021 à Grande Echelle - Département 57 Moselle",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d57",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D57",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -335,7 +335,7 @@
             {
               "title": "Occupation du sol 2021 - Département 67 Bas-Rhin",
               "description": "Occupation du sol 2021 à Grande Echelle - Département 67 Bas-Rhin",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d67",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D67",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -357,7 +357,7 @@
             {
               "title": "Occupation du sol 2021 - Département 68 Haut-Rhin",
               "description": "Occupation du sol 2021 à Grande Echelle - Département 68 Haut-Rhin",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d68",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D68",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -379,7 +379,7 @@
             {
               "title": "Occupation du sol 2021 - Département 88 Vosges",
               "description": "Occupation du sol 2021 à Grande Echelle - Département 88 Vosges",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d88",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D88",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -408,7 +408,7 @@
             {
               "title": "Occupation du sol 2019 - Département 08 Ardennes",
               "description": "Occupation du sol 2019 à Grande Echelle - Département 08 Ardennes",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d08",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D08",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -430,7 +430,7 @@
             {
               "title": "Occupation du sol 2019 - Département 10 Aube",
               "description": "Occupation du sol 2019 à Grande Echelle - Département 10 Aube",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d10",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D10",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -452,7 +452,7 @@
             {
               "title": "Occupation du sol 2019 - Département 51 Marne",
               "description": "Occupation du sol 2019 à Grande Echelle - Département 51 Marne",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d51",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D51",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -496,7 +496,7 @@
             {
               "title": "Occupation du sol 2019 - Département 54 Meurthe-et-Moselle",
               "description": "Occupation du sol 2019 à Grande Echelle - Département 54 Meurthe-et-Moselle",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d54",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D54",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -518,7 +518,7 @@
             {
               "title": "Occupation du sol 2019 - Département 55 Meuse",
               "description": "Occupation du sol 2019 à Grande Echelle - Département 55 Meuse",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d55",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D55",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -540,7 +540,7 @@
             {
               "title": "Occupation du sol 2019 - Département 57 Moselle",
               "description": "Occupation du sol 2019 à Grande Echelle - Département 57 Moselle",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d57",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D57",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -562,7 +562,7 @@
             {
               "title": "Occupation du sol 2019 - Département 67 Bas-Rhin",
               "description": "Occupation du sol 2010 à Grande Echelle - Département 67 Bas-Rhin",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d67",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D67",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -584,7 +584,7 @@
             {
               "title": "Occupation du sol 2019 - Département 68 Haut-Rhin",
               "description": "Occupation du sol 2019 à Grande Echelle - Département 68 Haut-Rhin",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d68",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D68",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -606,7 +606,7 @@
             {
               "title": "Occupation du sol 2019 - Département 88 Vosges",
               "description": "Occupation du sol 2019 à Grande Echelle - Département 88 Vosges",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d88",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D88",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -635,7 +635,7 @@
             {
               "title": "Occupation du sol 2010 - Département 08 Ardennes",
               "description": "Occupation du sol 2010 à Grande Echelle - Département 08 Ardennes",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d08",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D08",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -657,7 +657,7 @@
             {
               "title": "Occupation du sol 2010 - Département 10 Aube",
               "description": "Occupation du sol 2010 à Grande Echelle - Département 10 Aube",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d10",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D10",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -679,7 +679,7 @@
             {
               "title": "Occupation du sol 2010 - Département 51 Marne",
               "description": "Occupation du sol 2010 à Grande Echelle - Département 51 Marne",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d51",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D51",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -723,7 +723,7 @@
             {
               "title": "Occupation du sol 2010 - Département 54 Meurthe-et-Moselle",
               "description": "Occupation du sol 2010 à Grande Echelle - Département 54 Meurthe-et-Moselle",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d54",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D54",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -745,7 +745,7 @@
             {
               "title": "Occupation du sol 2010 - Département 55 Meuse",
               "description": "Occupation du sol 2010 à Grande Echelle - Département 55 Meuse",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d55",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D55",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -767,7 +767,7 @@
             {
               "title": "Occupation du sol 2010 - Département 57 Moselle",
               "description": "Occupation du sol 2010 à Grande Echelle - Département 57 Moselle",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d57",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D57",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -789,7 +789,7 @@
             {
               "title": "Occupation du sol 2010 - Département 67 Bas-Rhin",
               "description": "Occupation du sol 2010 à Grande Echelle - Département 67 Bas-Rhin",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d67",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D67",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -811,7 +811,7 @@
             {
               "title": "Occupation du sol 2010 - Département 68 Haut-Rhin",
               "description": "Occupation du sol 2010 à Grande Echelle - Département 68 Haut-Rhin",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d68",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D68",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -833,7 +833,7 @@
             {
               "title": "Occupation du sol 2010 - Département 88 Vosges",
               "description": "Occupation du sol 2010 à Grande Echelle - Département 88 Vosges",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d88",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D88",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -862,7 +862,7 @@
             {
               "title": "OCS 2021 - Département 08 Ardennes - nomenclature CS",
               "description": "Occupation du sol 2021 - Département 08 Ardennes - nomenclature CS",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d08",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D08",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -884,7 +884,7 @@
             {
               "title": "OCS 2021 - Département 10 Aube - nomenclature CS",
               "description": "Occupation du sol 2021 - Département 10 Aube - nomenclature CS",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d10",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D10",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -906,7 +906,7 @@
             {
               "title": "OCS 2021 - Département 51 Marne - nomenclature CS",
               "description": "Occupation du sol 2021 - Département 51 Marne - nomenclature CS",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d51",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D51",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -928,7 +928,7 @@
             {
               "title": "OCS 2021 - Département 52 Haute-Marne - nomenclature CS",
               "description": "Occupation du sol 2021 - Département 52 Haute-Marne - nomenclature CS",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d52",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D52",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -950,7 +950,7 @@
             {
               "title": "OCS 2021 - Département 54 Meurthe-et-Moselle - nomenclature CS",
               "description": "Occupation du sol 2021 - Département 54 Meurthe-et-Moselle - nomenclature CS",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d54",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D54",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -972,7 +972,7 @@
             {
               "title": "OCS 2021 - Département 55 Meuse - nomenclature CS",
               "description": "Occupation du sol 2021 - Département 55 Meuse - nomenclature CS",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d55",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D55",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -994,7 +994,7 @@
             {
               "title": "OCS 2021 - Département 57 Moselle - nomenclature CS",
               "description": "Occupation du sol 2021 - Département 57 Moselle - nomenclature CS",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d57",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D57",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -1016,7 +1016,7 @@
             {
               "title": "OCS 2021 - Département 67 Bas-Rhin - nomenclature CS",
               "description": "Occupation du sol 2021 - Département 67 Bas-Rhin - nomenclature CS",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d67",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D67",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -1038,7 +1038,7 @@
             {
               "title": "OCS 2021 - Département 68 Haut-Rhin - nomenclature CS",
               "description": "Occupation du sol 2021 - Département 68 Haut-Rhin - nomenclature CS",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d68",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D68",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -1060,7 +1060,7 @@
             {
               "title": "OCS 2021 - Département 88 Vosges - nomenclature CS",
               "description": "Occupation du sol 2021 - Département 88 Vosges - nomenclature CS",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d88",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D88",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -1089,7 +1089,7 @@
             {
               "title": "OCS 2019 - Département 08 Ardennes - nomenclature CS",
               "description": "Occupation du sol 2019 - Département 08 Ardennes - nomenclature CS",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d08",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D08",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -1111,7 +1111,7 @@
             {
               "title": "OCS 2019 - Département 10 Aube - nomenclature CS",
               "description": "Occupation du sol 2019 - Département 10 Aube - nomenclature CS",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d10",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D10",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -1133,7 +1133,7 @@
             {
               "title": "OCS 2019 - Département 51 Marne - nomenclature CS",
               "description": "Occupation du sol 2019 - Département 51 Marne - nomenclature CS",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d51",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D51",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -1177,7 +1177,7 @@
             {
               "title": "OCS 2019 - Département 54 Meurthe-et-Moselle - nomenclature CS",
               "description": "Occupation du sol 2019 - Département 54 Meurthe-et-Moselle - nomenclature CS",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d54",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D54",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -1199,7 +1199,7 @@
             {
               "title": "OCS 2019 - Département 55 Meuse - nomenclature CS",
               "description": "Occupation du sol 2019 - Département 55 Meuse - nomenclature CS",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d55",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D55",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -1221,7 +1221,7 @@
             {
               "title": "OCS 2019 - Département 57 Moselle - nomenclature CS",
               "description": "Occupation du sol 2019 - Département 57 Moselle - nomenclature CS",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d57",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D57",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -1243,7 +1243,7 @@
             {
               "title": "OCS 2019 - Département 67 Bas-Rhin - nomenclature CS",
               "description": "Occupation du sol 2019 - Département 67 Bas-Rhin - nomenclature CS",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d67",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D67",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -1265,7 +1265,7 @@
             {
               "title": "OCS 2019 - Département 68 Haut-Rhin - nomenclature CS",
               "description": "Occupation du sol 2019 - Département 68 Haut-Rhin - nomenclature CS",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d68",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D68",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -1287,7 +1287,7 @@
             {
               "title": "OCS 2019 - Département 88 Vosges - nomenclature CS",
               "description": "Occupation du sol 2019 - Département 88 Vosges - nomenclature CS",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d88",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D88",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -1316,7 +1316,7 @@
             {
               "title": "OCS 2010 - Département 08 Ardennes - nomenclature CS",
               "description": "Occupation du sol 2010 - Département 08 Ardennes - nomenclature CS",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d08",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D08",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -1338,7 +1338,7 @@
             {
               "title": "OCS 2010 - Département 10 Aube - nomenclature CS",
               "description": "Occupation du sol 2010 - Département 10 Aube - nomenclature CS",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d10",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D10",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -1360,7 +1360,7 @@
             {
               "title": "OCS 2010 - Département 51 Marne - nomenclature CS",
               "description": "Occupation du sol 2010 - Département 51 Marne - nomenclature CS",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d51",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D51",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -1404,7 +1404,7 @@
             {
               "title": "OCS 2010 - Département 54 Meurthe-et-Moselle - nomenclature CS",
               "description": "Occupation du sol 2010 - Département 54 Meurthe-et-Moselle - nomenclature CS",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d54",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D54",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -1426,7 +1426,7 @@
             {
               "title": "OCS 2010 - Département 55 Meuse - nomenclature CS",
               "description": "Occupation du sol 2010 - Département 55 Meuse - nomenclature CS",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d55",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D55",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -1448,7 +1448,7 @@
             {
               "title": "OCS 2010 - Département 57 Moselle - nomenclature CS",
               "description": "Occupation du sol 2010 - Département 57 Moselle - nomenclature CS",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d57",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D57",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -1470,7 +1470,7 @@
             {
               "title": "OCS 2010 - Département 67 Bas-Rhin - nomenclature CS",
               "description": "Occupation du sol 2010 - Département 67 Bas-Rhin - nomenclature CS",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d67",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D67",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -1492,7 +1492,7 @@
             {
               "title": "OCS 2010 - Département 68 Haut-Rhin - nomenclature CS",
               "description": "Occupation du sol 2010 - Département 68 Haut-Rhin - nomenclature CS",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d68",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D68",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -1514,7 +1514,7 @@
             {
               "title": "OCS 2010 - Département 88 Vosges - nomenclature CS",
               "description": "Occupation du sol 2010 - Département 88 Vosges - nomenclature CS",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d88",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D88",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -1543,7 +1543,7 @@
             {
               "title": "OCS 2021 - Département 08 Ardennes - nomenclature LCR niv1",
               "description": "Occupation du sol 2021 - Département 08 Ardennes - nomenclature LCR niv1",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d08",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D08",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -1565,7 +1565,7 @@
             {
               "title": "OCS 2021 - Département 10 Aube - nomenclature LCR niv1",
               "description": "Occupation du sol 2021 - Département 10 Aube - nomenclature LCR niv1",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d10",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D10",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -1587,7 +1587,7 @@
             {
               "title": "OCS 2021 - Département 51 Marne - nomenclature LCR niv1",
               "description": "Occupation du sol 2021 - Département 51 Marne - nomenclature LCR niv1",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d51",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D51",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -1609,7 +1609,7 @@
             {
               "title": "OCS 2021 - Département 52 Haute-Marne - nomenclature LCR niv1",
               "description": "Occupation du sol 2021 - Département 52 Haute-Marne - nomenclature LCR niv1",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d52",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D52",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -1631,7 +1631,7 @@
             {
               "title": "OCS 2021 - Département 54 Meurthe-et-Moselle - nomenclature LCR niv1",
               "description": "Occupation du sol 2021 - Département 54 Meurthe-et-Moselle - nomenclature LCR niv1",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d54",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D54",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -1653,7 +1653,7 @@
             {
               "title": "OCS 2021 - Département 55 Meuse - nomenclature LCR niv1",
               "description": "Occupation du sol 2021 - Département 55 Meuse - nomenclature LCR niv1",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d55",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D55",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -1675,7 +1675,7 @@
             {
               "title": "OCS 2021 - Département 57 Moselle - nomenclature LCR niv1",
               "description": "Occupation du sol 2021 - Département 57 Moselle - nomenclature LCR niv1",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d57",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D57",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -1697,7 +1697,7 @@
             {
               "title": "OCS 2021 - Département 67 Bas-Rhin - nomenclature LCR niv1",
               "description": "Occupation du sol 2021 - Département 67 Bas-Rhin - nomenclature LCR niv1",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d67",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D67",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -1719,7 +1719,7 @@
             {
               "title": "OCS 2021 - Département 68 Haut-Rhin - nomenclature LCR niv1",
               "description": "Occupation du sol 2021 - Département 68 Haut-Rhin - nomenclature LCR niv1",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d68",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D68",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -1741,7 +1741,7 @@
             {
               "title": "OCS 2021 - Département 88 Vosges - nomenclature LCR niv1",
               "description": "Occupation du sol 2021 - Département 88 Vosges - nomenclature LCR niv1",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d88",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D88",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -1770,7 +1770,7 @@
             {
               "title": "OCS 2019 - Département 08 Ardennes - nomenclature LCR niv1",
               "description": "Occupation du sol 2019 - Département 08 Ardennes - nomenclature LCR niv1",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d08",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D08",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -1792,7 +1792,7 @@
             {
               "title": "OCS 2019 - Département 10 Aube - nomenclature LCR niv1",
               "description": "Occupation du sol 2019 - Département 10 Aube - nomenclature LCR niv1",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d10",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D10",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -1814,7 +1814,7 @@
             {
               "title": "OCS 2019 - Département 51 Marne - nomenclature LCR niv1",
               "description": "Occupation du sol 2019 - Département 51 Marne - nomenclature LCR niv1",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d51",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D51",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -1858,7 +1858,7 @@
             {
               "title": "OCS 2019 - Département 54 Meurthe-et-Moselle - nomenclature LCR niv1",
               "description": "Occupation du sol 2019 - Département 54 Meurthe-et-Moselle - nomenclature LCR niv1",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d54",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D54",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -1880,7 +1880,7 @@
             {
               "title": "OCS 2019 - Département 55 Meuse - nomenclature LCR niv1",
               "description": "Occupation du sol 2019 - Département 55 Meuse - nomenclature LCR niv1",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d55",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D55",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -1902,7 +1902,7 @@
             {
               "title": "OCS 2019 - Département 57 Moselle - nomenclature LCR niv1",
               "description": "Occupation du sol 2019 - Département 57 Moselle - nomenclature LCR niv1",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d57",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D57",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -1924,7 +1924,7 @@
             {
               "title": "OCS 2019 - Département 67 Bas-Rhin - nomenclature LCR niv1",
               "description": "Occupation du sol 2019 - Département 67 Bas-Rhin - nomenclature LCR niv1",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d67",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D67",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -1946,7 +1946,7 @@
             {
               "title": "OCS 2019 - Département 68 Haut-Rhin - nomenclature LCR niv1",
               "description": "Occupation du sol 2019 - Département 68 Haut-Rhin - nomenclature LCR niv1",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d68",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D68",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -1968,7 +1968,7 @@
             {
               "title": "OCS 2019 - Département 88 Vosges - nomenclature LCR niv1",
               "description": "Occupation du sol 2019 - Département 88 Vosges - nomenclature LCR niv1",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d88",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D88",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -1997,7 +1997,7 @@
             {
               "title": "OCS 2010 - Département 08 Ardennes - nomenclature LCR niv1",
               "description": "Occupation du sol 2010 - Département 08 Ardennes - nomenclature LCR niv1",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d08",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D08",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -2019,7 +2019,7 @@
             {
               "title": "OCS 2010 - Département 10 Aube - nomenclature LCR niv1",
               "description": "Occupation du sol 2010 - Département 10 Aube - nomenclature LCR niv1",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d10",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D10",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -2041,7 +2041,7 @@
             {
               "title": "OCS 2010 - Département 51 Marne - nomenclature LCR niv1",
               "description": "Occupation du sol 2010 - Département 51 Marne - nomenclature LCR niv1",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d51",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D51",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -2085,7 +2085,7 @@
             {
               "title": "OCS 2010 - Département 54 Meurthe-et-Moselle - nomenclature LCR niv1",
               "description": "Occupation du sol 2010 - Département 54 Meurthe-et-Moselle - nomenclature LCR niv1",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d54",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D54",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -2107,7 +2107,7 @@
             {
               "title": "OCS 2010 - Département 55 Meuse - nomenclature LCR niv1",
               "description": "Occupation du sol 2010 - Département 55 Meuse - nomenclature LCR niv1",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d55",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D55",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -2129,7 +2129,7 @@
             {
               "title": "OCS 2010 - Département 57 Moselle - nomenclature LCR niv1",
               "description": "Occupation du sol 2010 - Département 57 Moselle - nomenclature LCR niv1",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d57",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D57",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -2151,7 +2151,7 @@
             {
               "title": "OCS 2010 - Département 67 Bas-Rhin - nomenclature LCR niv1",
               "description": "Occupation du sol 2010 - Département 67 Bas-Rhin - nomenclature LCR niv1",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d67",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D67",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -2173,7 +2173,7 @@
             {
               "title": "OCS 2010 - Département 68 Haut-Rhin - nomenclature LCR niv1",
               "description": "Occupation du sol 2010 - Département 68 Haut-Rhin - nomenclature LCR niv1",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d68",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D68",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -2195,7 +2195,7 @@
             {
               "title": "OCS 2010 - Département 88 Vosges - nomenclature LCR niv1",
               "description": "Occupation du sol 2010 - Département 88 Vosges - nomenclature LCR niv1",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d88",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D88",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -2224,7 +2224,7 @@
             {
               "title": "OCS 2021 - Département 08 Ardennes - nomenclature LCR niv2",
               "description": "Occupation du sol 2021 - Département 08 Ardennes - nomenclature LCR niv2",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d08",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D08",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -2246,7 +2246,7 @@
             {
               "title": "OCS 2021 - Département 10 Aube - nomenclature LCR niv2",
               "description": "Occupation du sol 2021 - Département 10 Aube - nomenclature LCR niv2",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d10",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D10",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -2268,7 +2268,7 @@
             {
               "title": "OCS 2021 - Département 51 Marne - nomenclature LCR niv2",
               "description": "Occupation du sol 2021 - Département 51 Marne - nomenclature LCR niv2",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d51",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D51",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -2290,7 +2290,7 @@
             {
               "title": "OCS 2021 - Département 52 Haute-Marne - nomenclature LCR niv2",
               "description": "Occupation du sol 2021 - Département 52 Haute-Marne - nomenclature LCR niv2",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d52",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D52",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -2312,7 +2312,7 @@
             {
               "title": "OCS 2021 - Département 54 Meurthe-et-Moselle - nomenclature LCR niv2",
               "description": "Occupation du sol 2021 - Département 54 Meurthe-et-Moselle - nomenclature LCR niv2",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d54",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D54",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -2334,7 +2334,7 @@
             {
               "title": "OCS 2021 - Département 55 Meuse - nomenclature LCR niv2",
               "description": "Occupation du sol 2021 - Département 55 Meuse - nomenclature LCR niv2",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d55",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D55",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -2356,7 +2356,7 @@
             {
               "title": "OCS 2021 - Département 57 Moselle - nomenclature LCR niv2",
               "description": "Occupation du sol 2021 - Département 57 Moselle - nomenclature LCR niv2",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d57",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D57",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -2378,7 +2378,7 @@
             {
               "title": "OCS 2021 - Département 67 Bas-Rhin - nomenclature LCR niv2",
               "description": "Occupation du sol 2021 - Département 67 Bas-Rhin - nomenclature LCR niv2",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d67",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D67",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -2400,7 +2400,7 @@
             {
               "title": "OCS 2021 - Département 68 Haut-Rhin - nomenclature LCR niv2",
               "description": "Occupation du sol 2021 - Département 68 Haut-Rhin - nomenclature LCR niv2",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d68",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D68",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -2422,7 +2422,7 @@
             {
               "title": "OCS 2021 - Département 88 Vosges - nomenclature LCR niv2",
               "description": "Occupation du sol 2021 - Département 88 Vosges - nomenclature LCR niv2",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d88",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D88",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -2451,7 +2451,7 @@
             {
               "title": "OCS 2019 - Département 08 Ardennes - nomenclature LCR niv2",
               "description": "Occupation du sol 2019 - Département 08 Ardennes - nomenclature LCR niv2",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d08",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D08",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -2473,7 +2473,7 @@
             {
               "title": "OCS 2019 - Département 10 Aube - nomenclature LCR niv2",
               "description": "Occupation du sol 2019 - Département 10 Aube - nomenclature LCR niv2",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d10",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D10",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -2495,7 +2495,7 @@
             {
               "title": "OCS 2019 - Département 51 Marne - nomenclature LCR niv2",
               "description": "Occupation du sol 2019 - Département 51 Marne - nomenclature LCR niv2",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d51",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D51",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -2539,7 +2539,7 @@
             {
               "title": "OCS 2019 - Département 54 Meurthe-et-Moselle - nomenclature LCR niv2",
               "description": "Occupation du sol 2019 - Département 54 Meurthe-et-Moselle - nomenclature LCR niv2",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d54",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D54",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -2561,7 +2561,7 @@
             {
               "title": "OCS 2019 - Département 55 Meuse - nomenclature LCR niv2",
               "description": "Occupation du sol 2019 - Département 55 Meuse - nomenclature LCR niv2",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d55",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D55",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -2583,7 +2583,7 @@
             {
               "title": "OCS 2019 - Département 57 Moselle - nomenclature LCR niv2",
               "description": "Occupation du sol 2019 - Département 57 Moselle - nomenclature LCR niv2",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d57",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D57",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -2605,7 +2605,7 @@
             {
               "title": "OCS 2019 - Département 67 Bas-Rhin - nomenclature LCR niv2",
               "description": "Occupation du sol 2019 - Département 67 Bas-Rhin - nomenclature LCR niv2",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d67",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D67",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -2627,7 +2627,7 @@
             {
               "title": "OCS 2019 - Département 68 Haut-Rhin - nomenclature LCR niv2",
               "description": "Occupation du sol 2019 - Département 68 Haut-Rhin - nomenclature LCR niv2",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d68",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D68",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -2649,7 +2649,7 @@
             {
               "title": "OCS 2019 - Département 88 Vosges - nomenclature LCR niv2",
               "description": "Occupation du sol 2019 - Département 88 Vosges - nomenclature LCR niv2",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d88",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D88",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -2678,7 +2678,7 @@
             {
               "title": "OCS 2010 - Département 08 Ardennes - nomenclature LCR niv2",
               "description": "Occupation du sol 2010 - Département 08 Ardennes - nomenclature LCR niv2",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d08",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D08",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -2700,7 +2700,7 @@
             {
               "title": "OCS 2010 - Département 10 Aube - nomenclature LCR niv2",
               "description": "Occupation du sol 2010 - Département 10 Aube - nomenclature LCR niv2",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d10",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D10",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -2722,7 +2722,7 @@
             {
               "title": "OCS 2010 - Département 51 Marne - nomenclature LCR niv2",
               "description": "Occupation du sol 2010 - Département 51 Marne - nomenclature LCR niv2",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d51",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D51",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -2766,7 +2766,7 @@
             {
               "title": "OCS 2010 - Département 54 Meurthe-et-Moselle - nomenclature LCR niv2",
               "description": "Occupation du sol 2010 - Département 54 Meurthe-et-Moselle - nomenclature LCR niv2",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d54",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D54",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -2788,7 +2788,7 @@
             {
               "title": "OCS 2010 - Département 55 Meuse - nomenclature LCR niv2",
               "description": "Occupation du sol 2010 - Département 55 Meuse - nomenclature LCR niv2",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d55",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D55",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -2810,7 +2810,7 @@
             {
               "title": "OCS 2010 - Département 57 Moselle - nomenclature LCR niv2",
               "description": "Occupation du sol 2010 - Département 57 Moselle - nomenclature LCR niv2",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d57",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D57",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -2832,7 +2832,7 @@
             {
               "title": "OCS 2010 - Département 67 Bas-Rhin - nomenclature LCR niv2",
               "description": "Occupation du sol 2010 - Département 67 Bas-Rhin - nomenclature LCR niv2",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d67",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D67",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -2854,7 +2854,7 @@
             {
               "title": "OCS 2010 - Département 68 Haut-Rhin - nomenclature LCR niv2",
               "description": "Occupation du sol 2010 - Département 68 Haut-Rhin - nomenclature LCR niv2",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d68",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D68",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -2876,7 +2876,7 @@
             {
               "title": "OCS 2010 - Département 88 Vosges - nomenclature LCR niv2",
               "description": "Occupation du sol 2010 - Département 88 Vosges - nomenclature LCR niv2",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d88",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D88",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -2905,7 +2905,7 @@
             {
               "title": "OCS 2021 - Département 08 Ardennes - ENAF",
               "description": "Occupation du sol 2021 - Département 08 Ardennes - ENAF",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d08",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D08",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -2927,7 +2927,7 @@
             {
               "title": "OCS 2021 - Département 10 Aube - ENAF",
               "description": "Occupation du sol 2021 - Département 10 Aube - ENAF",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d10",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D10",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -2949,7 +2949,7 @@
             {
               "title": "OCS 2021 - Département 51 Marne - ENAF",
               "description": "Occupation du sol 2021 - Département 51 Marne - ENAF",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d51",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D51",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -2971,7 +2971,7 @@
             {
               "title": "OCS 2021 - Département 52 Haute-Marne - ENAF",
               "description": "Occupation du sol 2021 - Département 52 Haute-Marne - ENAF",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d52",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D52",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -2993,7 +2993,7 @@
             {
               "title": "OCS 2021 - Département 54 Meurthe-et-Moselle - ENAF",
               "description": "Occupation du sol 2021 - Département 54 Meurthe-et-Moselle - ENAF",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d54",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D54",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -3015,7 +3015,7 @@
             {
               "title": "OCS 2021 - Département 55 Meuse - ENAF",
               "description": "Occupation du sol 2021 - Département 55 Meuse - ENAF",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d55",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D55",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -3037,7 +3037,7 @@
             {
               "title": "OCS 2021 - Département 57 Moselle - ENAF",
               "description": "Occupation du sol 2021 - Département 57 Moselle - ENAF",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d57",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D57",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -3059,7 +3059,7 @@
             {
               "title": "OCS 2021 - Département 67 Bas-Rhin - ENAF",
               "description": "Occupation du sol 2021 - Département 67 Bas-Rhin - ENAF",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d67",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D67",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -3081,7 +3081,7 @@
             {
               "title": "OCS 2021 - Département 68 Haut-Rhin - ENAF",
               "description": "Occupation du sol 2021 - Département 68 Haut-Rhin - ENAF",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d68",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D68",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -3103,7 +3103,7 @@
             {
               "title": "OCS 2021 - Département 88 Vosges - ENAF",
               "description": "Occupation du sol 2021 - Département 88 Vosges - ENAF",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d88",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D88",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -3132,7 +3132,7 @@
             {
               "title": "OCS 2019 - Département 08 Ardennes - ENAF",
               "description": "Occupation du sol 2019 - Département 08 Ardennes - ENAF",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d08",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D08",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -3154,7 +3154,7 @@
             {
               "title": "OCS 2019 - Département 10 Aube - ENAF",
               "description": "Occupation du sol 2019 - Département 10 Aube - ENAF",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d10",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D10",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -3176,7 +3176,7 @@
             {
               "title": "OCS 2019 - Département 51 Marne - ENAF",
               "description": "Occupation du sol 2019 - Département 51 Marne - ENAF",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d51",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D51",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -3220,7 +3220,7 @@
             {
               "title": "OCS 2019 - Département 54 Meurthe-et-Moselle - ENAF",
               "description": "Occupation du sol 2019 - Département 54 Meurthe-et-Moselle - ENAF",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d54",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D54",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -3242,7 +3242,7 @@
             {
               "title": "OCS 2019 - Département 55 Meuse - ENAF",
               "description": "Occupation du sol 2019 - Département 55 Meuse - ENAF",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d55",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D55",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -3264,7 +3264,7 @@
             {
               "title": "OCS 2019 - Département 57 Moselle - ENAF",
               "description": "Occupation du sol 2019 - Département 57 Moselle - ENAF",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d57",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D57",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -3286,7 +3286,7 @@
             {
               "title": "OCS 2019 - Département 67 Bas-Rhin - ENAF",
               "description": "Occupation du sol 2019 - Département 67 Bas-Rhin - ENAF",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d67",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D67",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -3308,7 +3308,7 @@
             {
               "title": "OCS 2019 - Département 68 Haut-Rhin - ENAF",
               "description": "Occupation du sol 2019 - Département 68 Haut-Rhin - ENAF",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d68",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D68",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -3330,7 +3330,7 @@
             {
               "title": "OCS 2019 - Département 88 Vosges - ENAF",
               "description": "Occupation du sol 2019 - Département 88 Vosges - ENAF",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d88",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D88",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -3359,7 +3359,7 @@
             {
               "title": "OCS 2010 - Département 08 Ardennes - ENAF",
               "description": "Occupation du sol 2010 - Département 08 Ardennes - ENAF",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d08",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D08",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -3381,7 +3381,7 @@
             {
               "title": "OCS 2010 - Département 10 Aube - ENAF",
               "description": "Occupation du sol 2010 - Département 10 Aube - ENAF",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d10",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D10",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -3403,7 +3403,7 @@
             {
               "title": "OCS 2010 - Département 51 Marne - ENAF",
               "description": "Occupation du sol 2010 - Département 51 Marne - ENAF",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d51",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D51",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -3447,7 +3447,7 @@
             {
               "title": "OCS 2010 - Département 54 Meurthe-et-Moselle - ENAF",
               "description": "Occupation du sol 2010 - Département 54 Meurthe-et-Moselle - ENAF",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d54",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D54",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -3469,7 +3469,7 @@
             {
               "title": "OCS 2010 - Département 55 Meuse - ENAF",
               "description": "Occupation du sol 2010 - Département 55 Meuse - ENAF",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d55",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D55",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -3491,7 +3491,7 @@
             {
               "title": "OCS 2010 - Département 57 Moselle - ENAF",
               "description": "Occupation du sol 2010 - Département 57 Moselle - ENAF",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d57",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D57",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -3513,7 +3513,7 @@
             {
               "title": "OCS 2010 - Département 67 Bas-Rhin - ENAF",
               "description": "Occupation du sol 2010 - Département 67 Bas-Rhin - ENAF",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d67",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D67",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -3535,7 +3535,7 @@
             {
               "title": "OCS 2010 - Département 68 Haut-Rhin - ENAF",
               "description": "Occupation du sol 2010 - Département 68 Haut-Rhin - ENAF",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d68",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D68",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -3557,7 +3557,7 @@
             {
               "title": "OCS 2010 - Département 88 Vosges - ENAF",
               "description": "Occupation du sol 2010 - Département 88 Vosges - ENAF",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d88",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D88",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -3586,7 +3586,7 @@
             {
               "title": "OCS 2021 - Département 08 Ardennes - imperméabilisation",
               "description": "Occupation du sol 2021 - Département 08 Ardennes - imperméabilisation",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d08",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D08",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -3608,7 +3608,7 @@
             {
               "title": "OCS 2021 - Département 10 Aube - imperméabilisation",
               "description": "Occupation du sol 2021 - Département 10 Aube - imperméabilisation",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d10",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D10",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -3630,7 +3630,7 @@
             {
               "title": "OCS 2021 - Département 51 Marne - imperméabilisation",
               "description": "Occupation du sol 2021 - Département 51 Marne - imperméabilisation",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d51",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D51",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -3652,7 +3652,7 @@
             {
               "title": "OCS 2021 - Département 52 Haute-Marne - imperméabilisation",
               "description": "Occupation du sol 2021 - Département 52 Haute-Marne - imperméabilisation",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d52",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D52",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -3674,7 +3674,7 @@
             {
               "title": "OCS 2021 - Département 54 Meurthe-et-Moselle - imperméabilisation",
               "description": "Occupation du sol 2021 - Département 54 Meurthe-et-Moselle - imperméabilisation",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d54",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D54",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -3696,7 +3696,7 @@
             {
               "title": "OCS 2021 - Département 55 Meuse - imperméabilisation",
               "description": "Occupation du sol 2021 - Département 55 Meuse - imperméabilisation",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d55",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D55",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -3718,7 +3718,7 @@
             {
               "title": "OCS 2021 - Département 57 Moselle - imperméabilisation",
               "description": "Occupation du sol 2021 - Département 57 Moselle - imperméabilisation",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d57",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D57",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -3740,7 +3740,7 @@
             {
               "title": "OCS 2021 - Département 67 Bas-Rhin - imperméabilisation",
               "description": "Occupation du sol 2021 - Département 67 Bas-Rhin - imperméabilisation",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d67",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D67",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -3762,7 +3762,7 @@
             {
               "title": "OCS 2021 - Département 68 Haut-Rhin - imperméabilisation",
               "description": "Occupation du sol 2021 - Département 68 Haut-Rhin - imperméabilisation",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d68",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D68",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -3784,7 +3784,7 @@
             {
               "title": "OCS 2021 - Département 88 Vosges - imperméabilisation",
               "description": "Occupation du sol 2021 - Département 88 Vosges - imperméabilisation",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d88",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D88",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -3813,7 +3813,7 @@
             {
               "title": "OCS 2019 - Département 08 Ardennes - imperméabilisation",
               "description": "Occupation du sol 2019 - Département 08 Ardennes - imperméabilisation",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d08",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D08",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -3835,7 +3835,7 @@
             {
               "title": "OCS 2019 - Département 10 Aube - imperméabilisation",
               "description": "Occupation du sol 2019 - Département 10 Aube - imperméabilisation",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d10",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D10",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -3857,7 +3857,7 @@
             {
               "title": "OCS 2019 - Département 51 Marne - imperméabilisation",
               "description": "Occupation du sol 2019 - Département 51 Marne - imperméabilisation",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d51",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D51",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -3901,7 +3901,7 @@
             {
               "title": "OCS 2019 - Département 54 Meurthe-et-Moselle - imperméabilisation",
               "description": "Occupation du sol 2019 - Département 54 Meurthe-et-Moselle - imperméabilisation",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d54",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D54",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -3923,7 +3923,7 @@
             {
               "title": "OCS 2019 - Département 55 Meuse - imperméabilisation",
               "description": "Occupation du sol 2019 - Département 55 Meuse - imperméabilisation",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d55",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D55",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -3945,7 +3945,7 @@
             {
               "title": "OCS 2019 - Département 57 Moselle - imperméabilisation",
               "description": "Occupation du sol 2019 - Département 57 Moselle - imperméabilisation",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d57",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D57",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -3967,7 +3967,7 @@
             {
               "title": "OCS 2019 - Département 67 Bas-Rhin - imperméabilisation",
               "description": "Occupation du sol 2019 - Département 67 Bas-Rhin - imperméabilisation",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d67",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D67",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -3989,7 +3989,7 @@
             {
               "title": "OCS 2019 - Département 68 Haut-Rhin - imperméabilisation",
               "description": "Occupation du sol 2019 - Département 68 Haut-Rhin - imperméabilisation",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d68",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D68",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -4011,7 +4011,7 @@
             {
               "title": "OCS 2019 - Département 88 Vosges - imperméabilisation",
               "description": "Occupation du sol 2019 - Département 88 Vosges - imperméabilisation",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d88",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D88",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -4040,7 +4040,7 @@
             {
               "title": "OCS 2010 - Département 08 Ardennes - imperméabilisation",
               "description": "Occupation du sol 2010 - Département 08 Ardennes - imperméabilisation",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d08",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D08",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -4062,7 +4062,7 @@
             {
               "title": "OCS 2010 - Département 10 Aube - imperméabilisation",
               "description": "Occupation du sol 2010 - Département 10 Aube - imperméabilisation",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d10",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D10",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -4084,7 +4084,7 @@
             {
               "title": "OCS 2010 - Département 51 Marne - imperméabilisation",
               "description": "Occupation du sol 2010 - Département 51 Marne - imperméabilisation",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d51",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D51",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -4128,7 +4128,7 @@
             {
               "title": "OCS 2010 - Département 54 Meurthe-et-Moselle - imperméabilisation",
               "description": "Occupation du sol 2010 - Département 54 Meurthe-et-Moselle - imperméabilisation",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d54",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D54",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -4150,7 +4150,7 @@
             {
               "title": "OCS 2010 - Département 55 Meuse - imperméabilisation",
               "description": "Occupation du sol 2010 - Département 55 Meuse - imperméabilisation",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d55",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D55",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -4172,7 +4172,7 @@
             {
               "title": "OCS 2010 - Département 57 Moselle - imperméabilisation",
               "description": "Occupation du sol 2010 - Département 57 Moselle - imperméabilisation",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d57",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D57",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -4194,7 +4194,7 @@
             {
               "title": "OCS 2010 - Département 67 Bas-Rhin - imperméabilisation",
               "description": "Occupation du sol 2010 - Département 67 Bas-Rhin - imperméabilisation",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d67",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D67",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -4216,7 +4216,7 @@
             {
               "title": "OCS 2010 - Département 68 Haut-Rhin - imperméabilisation",
               "description": "Occupation du sol 2010 - Département 68 Haut-Rhin - imperméabilisation",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d68",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D68",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -4238,7 +4238,7 @@
             {
               "title": "OCS 2010 - Département 88 Vosges - imperméabilisation",
               "description": "Occupation du sol 2010 - Département 88 Vosges - imperméabilisation",
-              "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=fr-200052264-gge-ocs-grand-est-d88",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200052264-GGE-OCS-GRAND-EST-D88",
               "type": "wmts_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/gwc/service/wmts",
@@ -5051,6 +5051,73 @@
               1082898.0,
               7009400.0
             ]
+          ]
+        },
+        {
+          "title": "Vues aériennes 2025 - RVB",
+          "description": "Photographies aériennes prises dans le domaine visible en 2025",
+          "type": "folder",
+          "children": [
+            {
+              "title": "Vue aérienne de l'Aube 10 - 2025",
+              "description": "Orthophotographie de l'Aube - 2025 - 20cm",
+              "type": "wms_layer",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/b0b91d08-e5ad-4226-b94c-d3cbdab8268d",
+              "params": {
+                "url": "https://www.datagrandest.fr/geoserver/geograndest/ows",
+                "name": "ign-ortho-rvb-10-2025",
+                "format": "image/png",
+                "srs": "epsg:2154"
+              },
+              "bounding_boxes": [
+                [
+                  725000.0,
+                  6755000.0,
+                  840000.0,
+                  6850000.0
+                ]
+              ]
+            },
+            {
+              "title": "Vue aérienne de la Marne 51 - 2025",
+              "description": "Orthophotographie de la Marne 51 - 2025 - 20cm",
+              "type": "wms_layer",
+              "metadata_url": "",
+              "params": {
+                "url": "https://www.datagrandest.fr/geoserver/geograndest/ows",
+                "name": "ign-ortho-rvb-51-2025",
+                "format": "image/png",
+                "srs": "epsg:2154"
+              },
+              "bounding_boxes": [
+                [
+                  725000.0,
+                  6820000.0,
+                  850000.0,
+                  6925000.0
+                ]
+              ]
+            },
+            {
+              "title": "Vue aérienne de la Haute-Marne 52 - 2025",
+              "description": "Orthophotographie de la Haute-Marne 52 - 2025 - 20cm",
+              "type": "wms_layer",
+              "metadata_url": "",
+              "params": {
+                "url": "https://www.datagrandest.fr/geoserver/geograndest/ows",
+                "name": "ign-ortho-rvb-52-2025",
+                "format": "image/png",
+                "srs": "epsg:2154"
+              },
+              "bounding_boxes": [
+                [
+                  820000.0,
+                  6721000.0,
+                  917000.0,
+                  6846000.0
+                ]
+              ]
+            }
           ]
         },
         {
@@ -6358,14 +6425,94 @@
           ]
         },
         {
-          "title": "Vues aériennes locales",
-          "description": "Autres photographies aériennes prises à l'échelle locale",
+          "title": "Vues aériennes à très haute résolution - PCRS (< 5cm.)",
+          "description": "Autres photographies aériennes prises à l'échelle locale - Plan Corps de Rue Simplifié (PCRS)",
           "type": "folder",
           "children": [
             {
-              "title": "Agglomération de Haguenau - 2023",
+              "title": "Département des Ardennes (08) - 2024",
+              "description": "Orthophotographie couleur à une résolution de 5cm sur le département des Ardennes- 2024",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/947eb14e-350d-47c3-a42c-9d83bfb37b24",
+              "type": "wms_layer",
+              "params": {
+                "url": "https://www.datagrandest.fr/geoserver/fdea-08/wms",
+                "name": "fdea-orthophoto-2025",
+                "format": "image/png",
+                "srs": "epsg:2154"
+              },
+              "bounding_boxes": [
+                [
+                  773999.0,
+                  6904599.0,
+                  873200.0,
+                  7009600.0
+                ]
+              ]
+            },
+            {
+              "title": "C.C Bassin de Pompey, Mad et Moselle et Seille Grand Couronné - 2025",
+              "description": "Orthophotographie couleur à une résolution de 5cm sur les Communauté de Communes de Bassin de Pompey, Mad et Moselle et Seille Grand Couronné - 2025",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/65da34c8-5ea7-4818-ba91-a036b819fb10",
+              "type": "wms_layer",
+              "params": {
+                "url": "https://www.datagrandest.fr/geoserver/cc-bassin-pompey/wms",
+                "name": "CCMM_CCBP_CCSGC_d054_2025_cog",
+                "format": "image/png",
+                "srs": "epsg:2154"
+              },
+              "bounding_boxes": [
+                [
+                  900775.0,
+                  6842513.0,
+                  954318.0,
+                  6895341.0
+                ]
+              ]
+            },
+            {
+              "title": "C.C Thann Cernay - 2024",
+              "description": "Orthophotographie couleur à une résolution de 5cm sur la Communauté de Communes de Thann Cernay - 2024",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/1751013137721-1",
+              "type": "wms_layer",
+              "params": {
+                "url": "https://www.datagrandest.fr/geoserver/cc-thann-cernay/wms",
+                "name": "Thann-Cernay_2024_cog",
+                "format": "image/png",
+                "srs": "epsg:3948"
+              },
+              "bounding_boxes": [
+                [
+                  1999677.0,
+                  7177850.0,
+                  2016537.0,
+                  7195455.0
+                ]
+              ]
+            },
+            {
+              "title": "C.C Hanau la Petite Pierre - 2022",
+              "description": "Orthophotographie couleur à une résolution de 5cm sur la Communauté de Communes Hanau La Petite Pierre - 2022",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/FR-200067783-PCRS",
+              "type": "wms_layer",
+              "params": {
+                "url": "https://www.datagrandest.fr/geoserver/cc-hlpp/wms",
+                "name": "Hanau_2022_5cm_CC48",
+                "format": "image/png",
+                "srs": "epsg:3857"
+              },
+              "bounding_boxes": [
+                [
+                  837587.0,
+                  6219135.0,
+                  892376.0,
+                  6260806.0
+                ]
+              ]
+            },
+            {
+              "title": "C.A de Haguenau - 2023",
               "description": "Orthophotographie couleur à une résolution de 5cm sur la Communauté d’Agglomération de Haguenau - 2023",
-              "metadata_url": "https://www.datagrandest.fr/geonetwork/srv/fre/catalog.search#/metadata/Haguenau_5cm_2023_CC48",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/Haguenau_5cm_2023_CC48",
               "type": "wms_layer",
               "params": {
                 "url": "https://websig.agglo-haguenau.fr/mapserver/public/FLUX_WMS_ORTHO_CAH_2023.map",
@@ -6383,9 +6530,9 @@
               ]
             },
             {
-              "title": "Agglomération de Haguenau - 2022",
+              "title": "C.A de Haguenau - 2022",
               "description": "Orthophotographie couleur à une résolution de 5cm sur la Communauté d’Agglomération de Haguenau - 2022",
-              "metadata_url": "https://www.datagrandest.fr/geonetwork/srv/fre/catalog.search#/metadata/Haguenau_5cm_2022_CC48",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/Haguenau_5cm_2022_CC48",
               "type": "wms_layer",
               "params": {
                 "url": "https://websig.agglo-haguenau.fr/mapserver/public/FLUX_WMS_ORTHO_CAH_2022.map",
@@ -6403,9 +6550,9 @@
               ]
             },
             {
-              "title": "Agglomération de Haguenau - 2019",
+              "title": "C.A de Haguenau - 2019",
               "description": "Orthophotographie couleur à une résolution de 5cm sur la Communauté d’Agglomération de Haguenau - 2019",
-              "metadata_url": "https://www.datagrandest.fr/geonetwork/srv/fre/catalog.search#/metadata/Haguenau_5cm_2019_CC48",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/Haguenau_5cm_2019_CC48",
               "type": "wms_layer",
               "params": {
                 "url": "https://websig.agglo-haguenau.fr/mapserver/public/FLUX_WMS_ORTHO_CAH_2019.map",
@@ -6419,6 +6566,66 @@
                   6219135.0,
                   892376.0,
                   6260806.0
+                ]
+              ]
+            },
+            {
+              "title": "Grand Nancy - 2025",
+              "description": "Orthophotographie couleur à une résolution de 5cm sur la Métropole du Grand Nancy - 2025",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/1751355133512-1",
+              "type": "wms_layer",
+              "params": {
+                "url": "https://www.datagrandest.fr/geoserver/grand-nancy/wms",
+                "name": "GrandNancy_2024-MAJ_2025-RVB_5cm_L93_cog",
+                "format": "image/png",
+                "srs": "epsg:3857"
+              },
+              "bounding_boxes": [
+                [
+                  925000.0,
+                  6838000.0,
+                  944000.0,
+                  6855000.0
+                ]
+              ]
+            },
+            {
+              "title": "Grand Nancy - 2024",
+              "description": "Orthophotographie couleur à une résolution de 5cm sur la Métropole du Grand Nancy - 2024",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/ORTHO_2024_ECW",
+              "type": "wms_layer",
+              "params": {
+                "url": "https://www.datagrandest.fr/geoserver/grand-nancy/wms",
+                "name": "GrandNancy_2024-RVB_5cm_L93",
+                "format": "image/png",
+                "srs": "epsg:3857"
+              },
+              "bounding_boxes": [
+                [
+                  925000.0,
+                  6838000.0,
+                  944000.0,
+                  6855000.0
+                ]
+              ]
+            },
+            {
+              "title": "Grand Nancy - 2023",
+              "description": "Orthophotographie couleur à une résolution de 5cm sur la Métropole du Grand Nancy - 2023",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/ORTHO_2023_ECW",
+              "type": "wms_layer",
+              "params": {
+                "url": "https://www.datagrandest.fr/geoserver/grand-nancy/wms",
+                "name": "grand_nancy_2023_L93_rvb_cog",
+                "format": "image/png",
+                "srs": "epsg:3857"
+              },
+              "bounding_boxes": [
+                [
+                  925000.0,
+                  6838000.0,
+                  944000.0,
+                  6855000.0
                 ]
               ]
             },
@@ -6444,8 +6651,8 @@
             },
             {
               "title": "Grand Nancy - 2021",
-              "description": "Orthophotographie couleur à une résolution de 5cm sur la Métropole du Grand Nancy - 2019",
-              "metadata_url": "https://www.datagrandest.fr/geonetwork/srv/fre/catalog.search#/metadata/ORTHO_2021_ECW",
+              "description": "Orthophotographie couleur à une résolution de 5cm sur la Métropole du Grand Nancy - 2021",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/ORTHO_2021_ECW",
               "type": "wms_layer",
               "params": {
                 "url": "https://www.datagrandest.fr/geoserver/grand-nancy/wms",
@@ -6463,9 +6670,29 @@
               ]
             },
             {
+              "title": "Metz Métropole - 2024",
+              "description": "Orthophotoplan PCRS 2024 - EUROMETROPOLE de METZ ",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/metzmetropole_fdp_ort_2024_5cm_f09dd7e42072c15718bf2fffabb4008a",
+              "type": "wms_layer",
+              "params": {
+                "url": "https://maps.eurometropolemetz.eu/wms",
+                "name": "public:fdp_ort_2024_5cm",
+                "format": "image/png",
+                "srs": "epsg:2154"
+              },
+              "bounding_boxes": [
+                [
+                  915581.0,
+                  6876893.0,
+                  946644.0,
+                  6906897.0
+                ]
+              ]
+            },
+            {
               "title": "Metz Métropole - 2022",
               "description": "Orthophotoplan PCRS 2022 - EUROMETROPOLE de METZ ",
-              "metadata_url": "https://www.datagrandest.fr/geonetwork/srv/fre/catalog.search#/metadata/metzmetropole_fdp_ort_2022_5cm_79278b0234a86c4e765c3e4808a0f5f7",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/metzmetropole_fdp_ort_2022_5cm_79278b0234a86c4e765c3e4808a0f5f7",
               "type": "wms_layer",
               "params": {
                 "url": "https://maps.eurometropolemetz.eu/wms",
@@ -6485,7 +6712,7 @@
             {
               "title": "Metz Métropole - 2019",
               "description": "Orthophotoplan PCRS 2019 - EUROMETROPOLE de METZ",
-              "metadata_url": "https://www.datagrandest.fr/geonetwork/srv/fre/catalog.search#/metadata/metzmetropole_fdp_ort_2019_5cm_78432a321b329d437fafe522138b51d9",
+              "metadata_url": "https://www.datagrandest.fr/datahub/dataset/metzmetropole_fdp_ort_2019_5cm_78432a321b329d437fafe522138b51d9",
               "type": "wms_layer",
               "params": {
                 "url": "https://maps.eurometropolemetz.eu/wms",
@@ -6703,11 +6930,11 @@
         {
           "title": "Eoliennes instruites",
           "description": "Eoliennes instruites",
-          "metadata_url": "http://catalogue.geo-ide.developpement-durable.gouv.fr/catalogue/srv/fre/catalog.search#/metadata/fr-120066022-jdd-f1d59026-07e1-4b18-b4f0-6539190abf3d",
+          "metadata_url": "https://www.data.gouv.fr/datasets/eoliennes-de-la-region-grand-est",
           "type": "wfs_feature_type",
           "params": {
-            "url": "http://ogc.geo-ide.developpement-durable.gouv.fr/wxs?map=/opt/data/carto/geoide-catalogue/1.4/org_5443264/e13407d8-e36d-4f43-b273-fda2a34dcc9b.internet.map",
-            "name": "ms:EolienneICPE_P_R44",
+            "url": "https://ogc.geo-ide.developpement-durable.gouv.fr/wxs?map=/opt/data/stack/mapfiles/1.4/org_5443264/38af7029-d690-48dc-8cc4-e677caa01a1e.internet.map&SERVICE=WFS&REQUEST=GetCapabilities",
+            "name": "ms:MatEolien_P_R44",
             "version": "2.0.0",
             "srs": "epsg:2154"
           }
@@ -6715,11 +6942,11 @@
         {
           "title": "Parcs éoliens",
           "description": "Parcs éoliens de la région Grand Est au 03/06/2020",
-          "metadata_url": "http://catalogue.geo-ide.developpement-durable.gouv.fr/catalogue/srv/fre/catalog.search#/metadata/fr-120066022-jdd-baf93563-9b63-45b7-a458-16c011f946b3",
+          "metadata_url": "https://www.data.gouv.fr/datasets/sites-de-production-eolien-de-la-region-grand-est-instruits-ou-en-cours-dinstruction-par-la-dreal-au-titre-des-icpe",
           "type": "wfs_feature_type",
-          "params": {
-            "url": "http://ogc.geo-ide.developpement-durable.gouv.fr/wxs?map=/opt/data/carto/geoide-catalogue/1.4/org_5443264/80757b1b-a319-4304-9c65-bccee3420c6e.internet.map",
-            "name": "ms:ParcEolienneICPE_S_R44",
+          "params": {            
+            "url": "https://ogc.geo-ide.developpement-durable.gouv.fr/wxs?map=/opt/data/stack/mapfiles/1.4/org_5443264/fa1f4dbb-67dc-4b09-93cc-896ce2a49e93.internet.map&SERVICE=WFS&REQUEST=GetCapabilities",
+            "name": "ms:SiteEolien_S_R44",
             "version": "2.0.0",
             "srs": "epsg:2154"
           }
@@ -6881,7 +7108,7 @@
               "type": "wms_layer",
               "metadata_url": "https://inpn.mnhn.fr/telechargement/cartes-et-information-geographique/ep/pn",
               "params": {
-                "url": "https://ws.carmencarto.fr/WMS/119/fxx_inpn?",
+                "url": "http://ws.carmencarto.fr/WMS/119/fxx_inpn?",
                 "name": "Parcs_nationaux",
                 "format": "image/png",
                 "srs": "epsg:2154"
@@ -6988,26 +7215,26 @@
           "type": "folder",
           "children": [
             {
-              "title": "Zones de protection statique",
+              "title": "Zones de protection statique : version 2021-2026",
               "description": "Zones de protection statique",
-              "type": "wfs_feature_type",
+              "type": "wms_layer",
               "metadata_url": "http://catalogue.geo-ide.developpement-durable.gouv.fr/catalogue/srv/fre/catalog.search#/metadata/fr-120066022-jdd-c2177c5c-3e37-488a-b537-e020dfff4a4f",
               "params": {
-                "url": "http://ogc.geo-ide.developpement-durable.gouv.fr/wxs?map=/opt/data/carto/geoide-catalogue/1.4/org_5443264/aeffe9dc-4f98-4ed5-a65c-3e1001559a32.internet.map",
-                "name": "ms:X_HAMSTER_ZONE_PROTECTION_STATIQUE_S_ZINF_R44",
-                "version": "2.0.0",
+                "url": "https://ogc.geo-ide.developpement-durable.gouv.fr/wxs?map=/opt/data/carto/geoide-catalogue/1.4/org_5443264/ec96786f-b9ed-4343-acd6-ecc65fee669e.internet.map",
+                "name": "X_HAMSTER_ZONE_PROTECTION_STATIQUE_S_ZINF_R44_v_2016-2021",
+                "format": "image/png",
                 "srs": "epsg:2154"
               }
             },
             {
-              "title": "Zone d'accompagnement",
+              "title": "Zone d'accompagnement : version 2021 2026",
               "description": "DREAL - Zone d'accompagnement",
-              "type": "wfs_feature_type",
+              "type": "wms_layer",
               "metadata_url": "http://catalogue.geo-ide.developpement-durable.gouv.fr/catalogue/srv/fre/catalog.search#/metadata/fr-120066022-jdd-0ea0c200-e314-4412-9b2f-d2d12c0db4b4",
               "params": {
-                "url": "http://ogc.geo-ide.developpement-durable.gouv.fr/wxs?map=/opt/data/carto/geoide-catalogue/1.4/org_5443264/79b84c5e-cda1-4477-bb9b-d000e90c9fe7.internet.map",
-                "name": "ms:X_HAMSTER_ZONE_ACCOMPAGNEMENT_S_ZINF_R44",
-                "version": "2.0.0",
+                "url": "https://ogc.geo-ide.developpement-durable.gouv.fr/wxs?map=/opt/data/stack/mapfiles/1.4/org_5443264/db60edf5-06f6-4250-b53a-1c8cf14d8b44.internet.map",
+                "name": "X_HAMSTER_ZONE_ACCOMPAGNEMENT_S_ZINF_R44_v_2022-2026",
+                "format": "image/png",
                 "srs": "epsg:2154"
               }
             },
@@ -7088,25 +7315,6 @@
       ]
     },
     {
-      "title": "Sites et paysages",
-      "description": "DREAL Grand Est - Sites et paysages",
-      "type": "folder",
-      "children": [
-        {
-          "title": "Sites inscrits et classés",
-          "description": "DREAL - Sites inscrits et classés - Générateur de servitude d'utilité AC2 dans le Grand Est",
-          "type": "wfs_feature_type",
-          "metadata_url": "http://catalogue.geo-ide.developpement-durable.gouv.fr/catalogue/srv/fre/catalog.search#/metadata/fr-120066022-jdd-a24f4d09-6168-4e04-9383-5690e23b8a5c",
-          "params": {
-            "url": "http://ogc.geo-ide.developpement-durable.gouv.fr/wxs?map=/opt/data/carto/geoide-catalogue/1.4/org_5443264/a509e05b-6356-48a8-b326-9e13a5536aee.internet.map",
-            "name": "ms:AC2_GENERATEUR_SUP_S",
-            "version": "2.0.0",
-            "srs": "epsg:2154"
-          }
-        }
-      ]
-    },
-    {
       "title": "Aménagement",
       "description": "DREAL Grand Est - Aménagement",
       "type": "folder",
@@ -7162,25 +7370,6 @@
       ]
     },
     {
-      "title": "Impacts et risques antropiques",
-      "description": "DREAL Grand Est - Données concernant le climat, la qualité de l'air et l'énergie",
-      "type": "folder",
-      "children": [
-        {
-          "title": "ICPE avec surveillance environnementale",
-          "description": "Installations Classées pour la Protection de l'Environnement ayant mis en place une surveillance de leurs effets dans l'environnement",
-          "type": "wfs_feature_type",
-          "metadata_url": "http://catalogue.geo-ide.developpement-durable.gouv.fr/catalogue/srv/fre/catalog.search#/metadata/fr-120066022-jdd-fbe073b8-893b-44cc-9222-2425e6086b7e",
-          "params": {
-            "url": "http://ogc.geo-ide.developpement-durable.gouv.fr/wxs?map=/opt/data/carto/geoide-catalogue/1.4/org_5443264/a9382ad9-a8ad-437e-86eb-8a7b096cb6db.internet.map",
-            "name": "ms:ICPE_SURV_ENV_P_R44",
-            "version": "2.0.0",
-            "srs": "epsg:2154"
-          }
-        }
-      ]
-    },
-    {
       "title": "Forêts et Agriculture",
       "description": "ONF",
       "type": "folder",
@@ -7191,7 +7380,7 @@
           "type": "wfs_feature_type",
           "metadata_url": "https://geo.data.gouv.fr/fr/datasets/fac934f5b6934af22dc56b1651e02f5dbda782c6",
           "params": {
-            "url": "https://ws.carmencarto.fr/WFS/105/ONF_Forets?",
+            "url": "http://ws.carmencarto.fr/WFS/105/ONF_Forets?",
             "name": "ms:FOR_PUBL_FR",
             "version": "2.0.0",
             "srs": "epsg:2154"
@@ -7203,7 +7392,7 @@
           "type": "wfs_feature_type",
           "metadata_url": "https://geo.data.gouv.fr/fr/datasets/80ae3ad8d114ea35b08270e1a01caaa2727618cf",
           "params": {
-            "url": "https://ws.carmencarto.fr/WFS/105/ONF_Forets?",
+            "url": "http://ws.carmencarto.fr/WFS/105/ONF_Forets?",
             "name": "ms:PARC_PUBL_FR",
             "version": "2.0.0",
             "srs": "epsg:2154"
@@ -7215,7 +7404,7 @@
           "type": "wfs_feature_type",
           "metadata_url": "https://geo.data.gouv.fr/fr/datasets/b2db6517197b7b2e3ca3e39c7d4d8ffc3907e586",
           "params": {
-            "url": "https://ws.carmencarto.fr/WFS/105/ONF_Forets?",
+            "url": "http://ws.carmencarto.fr/WFS/105/ONF_Forets?",
             "name": "ms:DT_FR",
             "version": "2.0.0",
             "srs": "epsg:2154"
@@ -7227,7 +7416,7 @@
           "type": "wfs_feature_type",
           "metadata_url": "https://geo.data.gouv.fr/fr/datasets/041a6dcc5c63407d6b9da4894a255370de27403b",
           "params": {
-            "url": "https://ws.carmencarto.fr/WFS/105/ONF_Forets?",
+            "url": "http://ws.carmencarto.fr/WFS/105/ONF_Forets?",
             "name": "ms:ATE_FR",
             "version": "2.0.0",
             "srs": "epsg:2154"
@@ -7239,7 +7428,7 @@
           "type": "wfs_feature_type",
           "metadata_url": "https://geo.data.gouv.fr/fr/datasets/5db4e3b5d2f9d6c1b6f1f8f621047c089d623f22",
           "params": {
-            "url": "https://ws.carmencarto.fr/WFS/105/ONF_Forets?",
+            "url": "http://ws.carmencarto.fr/WFS/105/ONF_Forets?",
             "name": "ms:PRS_FR",
             "version": "2.0.0",
             "srs": "epsg:2154"
@@ -7316,7 +7505,7 @@
           "title": "ANS - Annuaire de santé régionale",
           "description": "ANS - Données de santé regionales téléchargées de l'ANS",
           "type": "wfs_feature_type",
-          "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=1710411433735-1",
+          "metadata_url": "https://www.datagrandest.fr/datahub/dataset/1710411433735-1",
           "params": {
             "url": "https://www.datagrandest.fr/geoserver/region-grand-est/wfs",
             "name": "region-grand-est:ans_grand_est",
@@ -7342,7 +7531,7 @@
           "title": "Événements touristiques (FMA)",
           "description": "Événements touristiques géolocalisés sur le territoire du Grand Est",
           "type": "wfs_feature_type",
-          "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=1714465202644-1",
+          "metadata_url": "https://www.datagrandest.fr/datahub/dataset/1714465202644-1",
           "params": {
             "url": "https://www.datagrandest.fr/geoserver/region-grand-est/wfs",
             "name": "region-grand-est:fma_distinct",
@@ -7353,7 +7542,7 @@
           "title": "Points d'intérêt touristique – POI’s",
           "description": "Points d'intérêt touristique sur le territoire du Grand Est",
           "type": "wfs_feature_type",
-          "metadata_url": "https://www.datagrandest.fr/data4citizen/visualisation/information/?id=1714465202644-1",
+          "metadata_url": "https://www.datagrandest.fr/datahub/dataset/1714465202644-1",
           "params": {
             "url": "https://www.datagrandest.fr/geoserver/region-grand-est/wfs",
             "name": "region-grand-est:poi_distinct",

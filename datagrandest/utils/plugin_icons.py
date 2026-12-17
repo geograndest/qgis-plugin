@@ -6,8 +6,8 @@ from qgis.PyQt.QtWidgets import QStyle
 from qgis.core import QgsApplication
 import os
 
-from datagrandest.utils.plugin_globals import PluginGlobals
-from datagrandest.utils.singleton import Singleton
+from .plugin_globals import PluginGlobals
+from .singleton import Singleton
 
 
 @Singleton
@@ -19,7 +19,7 @@ class PluginIcons:
 
         # Folder icon
         style = QgsApplication.style()
-        self.folder_icon = style.standardIcon(QStyle.SP_DirClosedIcon)
+        self.folder_icon = style.standardIcon(QStyle.StandardPixmap.SP_DirClosedIcon)
 
         warn_icon_path = os.path.join(
             PluginGlobals.instance().images_dir_path,

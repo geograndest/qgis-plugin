@@ -16,8 +16,8 @@ from qgis.core import (
 )
 from qgis.utils import iface
 
-from datagrandest.gui.tree_items import TreeWidgetItem
-from datagrandest.utils.plugin_globals import PluginGlobals
+from .tree_items import TreeWidgetItem
+from ..utils.plugin_globals import PluginGlobals
 
 
 class TreeWidget(QTreeWidget):
@@ -39,7 +39,7 @@ class TreeWidget(QTreeWidget):
         super(TreeWidget, self).__init__()
 
         # Selection
-        self.setSelectionMode(QAbstractItemView.SingleSelection)
+        self.setSelectionMode(QAbstractItemView.SelectionMode.SingleSelection)
 
         # Columns and headers
         self.setColumnCount(1)
@@ -50,7 +50,7 @@ class TreeWidget(QTreeWidget):
         self.itemDoubleClicked.connect(self.tree_item_double_clicked)
 
         # Context menu
-        self.setContextMenuPolicy(Qt.CustomContextMenu)
+        self.setContextMenuPolicy(Qt.ContextMenuPolicy.CustomContextMenu)
         self.customContextMenuRequested.connect(self.open_menu)
 
         # Enable drag of tree items
@@ -70,13 +70,15 @@ class TreeWidget(QTreeWidget):
                     create_subitem(child, subitem)
 
         self.clear()
+        tree_state_text.clear()      # réinitialise l'état des filtres
+        tree_state_extent.clear()
 
         if resources_tree is None:
             QgsMessageLog.logMessage(
                 u"Faute de fichier de configuration valide, aucune ressource ne peut être chargée "
                 u"dans le panneau de l'extension DataGrandEst.",
                 tag=u"DataGrandEst",
-                level=Qgis.Warning,
+                level=Qgis.MessageLevel.Warning,
             )
         elif resources_tree.children is not None and len(resources_tree.children) > 0:
             for child in resources_tree.children:
@@ -244,20 +246,20 @@ class TreeWidget(QTreeWidget):
         # combine tree state text with tree state extent
         self.combine_states()
 
-    # given 2 bboxes as lists : [minx, maxx, miny, maxy]
+    # given 2 bboxes as lists : [minx, miny, maxx, maxy] (GeoJSON order)
     # test if the 2 bboxes intersects
     def check_if_intersects(self, bbox1, bbox2):
+        x_min1, y_min1, x_max1, y_max1 = bbox1
+        x_min2, y_min2, x_max2, y_max2 = bbox2
         intersects = 0
-        # test if intersection of xs
         # xmax of bbox1 must be superior to xmin of bbox2
-        if bbox1[1] > bbox2[0]:
-            # xmin of bbox1 must be inferior to xmax of box2
-            if bbox1[0] < bbox2[1]:
-                # test if intersection of ys
+        if x_max1 > x_min2:
+            # xmin of bbox1 must be inferior to xmax of bbox2
+            if x_min1 < x_max2:
                 # ymax of bbox1 must be superior to ymin of bbox2
-                if bbox1[3] > bbox2[2]:
+                if y_max1 > y_min2:
                     # ymin of bbox1 must be inferior to ymax of bbox2
-                    if bbox1[2] < bbox2[3]:
+                    if y_min1 < y_max2:
                         intersects = 1
         return intersects
 
@@ -291,14 +293,17 @@ class TreeWidget(QTreeWidget):
             sourceCrs = QgsCoordinateReferenceSystem(
                 QgsProject.instance().crs().authid()
             )
-            destCrs = QgsCoordinateReferenceSystem(2154)
-            tr = QgsCoordinateTransform(sourceCrs, destCrs, QgsProject.instance())
+            destCrs = QgsCoordinateReferenceSystem("EPSG:2154")
+            tr = QgsCoordinateTransform(
+                sourceCrs, destCrs, QgsProject.instance().transformContext()
+            )
             map_extent_epsg2154 = tr.transformBoundingBox(map_extent)
-            # turns bbox into a list [xmin, xmax, ymin, ymax]
+            
+            # turns bbox into a list [xmin, ymin, xmax, ymax]
             bbox_map = [
                 map_extent_epsg2154.xMinimum(),
-                map_extent_epsg2154.xMaximum(),
                 map_extent_epsg2154.yMinimum(),
+                map_extent_epsg2154.xMaximum(),
                 map_extent_epsg2154.yMaximum(),
             ]
             # expands all folders
@@ -369,7 +374,7 @@ class TreeWidget(QTreeWidget):
         hide_empty_groups = PluginGlobals.instance().HIDE_EMPTY_GROUPS
 
         # iterator for hidden items only
-        it = QTreeWidgetItemIterator(self, QTreeWidgetItemIterator.Hidden)
+        it = QTreeWidgetItemIterator(self, QTreeWidgetItemIterator.IteratorFlag.Hidden)
         # for each item
         while it.value():
             item = it.value()
@@ -427,7 +432,7 @@ class TreeWidget(QTreeWidget):
         """
         selected_item = self.currentItem()
         menu = selected_item.create_menu()
-        menu.exec_(self.viewport().mapToGlobal(position))
+        menu.exec(self.viewport().mapToGlobal(position))
 
     # Constant and methods used for drag and drop of tree items onto the map
 
@@ -441,7 +446,7 @@ class TreeWidget(QTreeWidget):
         """ """
         mime_data = QTreeWidget.mimeData(self, items)
         encoded_data = QByteArray()
-        stream = QDataStream(encoded_data, QIODevice.WriteOnly)
+        stream = QDataStream(encoded_data, QIODevice.OpenModeFlag.WriteOnly)
 
         for item in items:
             layer_mime_data = item.item_data.layer_mime_data()
@@ -452,7 +457,7 @@ class TreeWidget(QTreeWidget):
 
     def dropMimeData(self, parent, index, data, action):
         """ """
-        if action == Qt.IgnoreAction:
+        if action == Qt.DropAction.IgnoreAction:
             return True
 
         return False

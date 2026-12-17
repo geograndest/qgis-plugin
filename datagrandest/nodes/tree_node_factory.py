@@ -2,6 +2,7 @@
 
 import os
 import json
+import uuid
 
 from qgis.core import (
     Qgis,
@@ -13,7 +14,7 @@ from qgis.PyQt.QtNetwork import QNetworkRequest, QNetworkReply
 from qgis.PyQt.QtCore import QUrl
 
 
-from datagrandest.utils.plugin_globals import PluginGlobals
+from ..utils.plugin_globals import PluginGlobals
 from .nodes import (
     WmsLayerTreeNode,
     WmsStyleLayerTreeNode,
@@ -32,36 +33,37 @@ def download_tree_config_file(file_url):
     Download the resources tree file
     """
     try:
-        # replace content of local config file by content of online config file
-        with open(PluginGlobals.instance().config_file_path, "w") as local_config_file:
+        request = QNetworkRequest(QUrl(file_url))
+        manager = QgsNetworkAccessManager.instance()
+        response: QgsNetworkReplyContent = manager.blockingGet(
+            request, forceRefresh=True
+        )
 
-            request = QNetworkRequest(QUrl(file_url))
-            manager = QgsNetworkAccessManager.instance()
-            response: QgsNetworkReplyContent = manager.blockingGet(
-                request, forceRefresh=True
-            )
+        if response.error() != QNetworkReply.NetworkError.NoError:
+            raise Exception(f"{response.error()} - {response.errorString()}")
 
-            if response.error() != QNetworkReply.NoError:
-                raise Exception(f"{response.error()} - {response.errorString()}")
+        data_raw_string = bytes(response.content()).decode("utf-8")
+        data = json.loads(data_raw_string)  # validation du JSON AVANT toute écriture
 
-            data_raw_string = bytes(response.content()).decode("utf-8")
-            data = json.loads(data_raw_string)
-
-            json.dump(data, local_config_file, ensure_ascii=False, indent=2)
+        # écriture atomique : fichier temporaire puis remplacement
+        temp_file_path = PluginGlobals.instance().config_file_path + ".tmp"
+        with open(temp_file_path, "w", encoding="utf-8") as temp_config_file:
+            json.dump(data, temp_config_file, ensure_ascii=False, indent=2)
+        os.replace(temp_file_path, PluginGlobals.instance().config_file_path)
 
     except Exception as e:
+        # ... bloc de gestion d'erreur IDENTIQUE à l'actuel (lignes 52-65)
         short_message = "Le téléchargement du fichier de configuration du plugin {0} a échoué.".format(
             PluginGlobals.instance().PLUGIN_TAG
         )
         PluginGlobals.instance().iface.messageBar().pushMessage(
-            "Erreur", short_message, level=Qgis.Critical
+            "Erreur", short_message, level=Qgis.MessageLevel.Critical
         )
-
         long_message = "{0}\nUrl du fichier : {1}\n{2}\n{3}".format(
             short_message, file_url, e.__doc__, e
         )
         QgsMessageLog.logMessage(
-            long_message, tag=PluginGlobals.instance().PLUGIN_TAG, level=Qgis.Critical
+            long_message, tag=PluginGlobals.instance().PLUGIN_TAG, level=Qgis.MessageLevel.Critical
         )
 
 
@@ -79,10 +81,10 @@ class TreeNodeFactory:
                 PluginGlobals.instance().PLUGIN_TAG
             )
             PluginGlobals.instance().iface.messageBar().pushMessage(
-                "Erreur", message, level=Qgis.Critical
+                "Erreur", message, level=Qgis.MessageLevel.Critical
             )
             QgsMessageLog.logMessage(
-                message, tag=PluginGlobals.instance().PLUGIN_TAG, level=Qgis.Critical
+                message, tag=PluginGlobals.instance().PLUGIN_TAG, level=Qgis.MessageLevel.Critical
             )
             return
 
@@ -101,14 +103,14 @@ class TreeNodeFactory:
                 PluginGlobals.instance().PLUGIN_TAG
             )
             PluginGlobals.instance().iface.messageBar().pushMessage(
-                "Erreur", short_message, level=Qgis.Critical
+                "Erreur", short_message, level=Qgis.MessageLevel.Critical
             )
 
             long_message = "{0}\n{1}\n{2}".format(short_message, e.__doc__, e)
             QgsMessageLog.logMessage(
                 long_message,
                 tag=PluginGlobals.instance().PLUGIN_TAG,
-                level=Qgis.Critical,
+                level=Qgis.MessageLevel.Critical,
             )
 
     def build_tree(self, tree_config, parent_node=None):
@@ -125,6 +127,10 @@ class TreeNodeFactory:
         node_ident = tree_config.get("ident", None)
         node_params = tree_config.get("params", None)
         node_bounding_boxes = tree_config.get("bounding_boxes", None)
+        
+        # dans build_tree, après la lecture des attributs :
+        if not node_ident:
+            node_ident = str(uuid.uuid4())
 
         if node_title:
             # Creation of the node

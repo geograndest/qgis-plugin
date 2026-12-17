@@ -11,7 +11,7 @@ from qgis.PyQt.QtWidgets import (
 )
 from qgis.utils import iface
 
-from datagrandest.gui.tree_widget import TreeWidget
+from .tree_widget import TreeWidget
 
 
 class DockWidget(QDockWidget):
@@ -22,13 +22,16 @@ class DockWidget(QDockWidget):
     def __init__(self, parent=None):
         """ """
         super(DockWidget, self).__init__()
-        objectName = "SimpleAccessDock"
+        self.setObjectName("SimpleAccessDock")
         self.init_gui()
 
     def init_gui(self):
         """ """
         self.setWindowTitle(u"DataGrandEst")
-        self.setAllowedAreas(Qt.LeftDockWidgetArea | Qt.RightDockWidgetArea)
+        self.setAllowedAreas(
+            Qt.DockWidgetArea.LeftDockWidgetArea
+            | Qt.DockWidgetArea.RightDockWidgetArea
+        )
 
         # Search bar.
         self.searchbar = QLineEdit()
@@ -59,7 +62,7 @@ class DockWidget(QDockWidget):
 
         self.layout = QVBoxLayout()
         self.layout.setSpacing(2)
-        self.layout.setMargin(0)
+        self.layout.setContentsMargins(0, 0, 0, 0)
         self.layout.addWidget(self.searchbar)
         self.layout.addWidget(self.displayvisible)
         self.layout.addWidget(self.treeWidget)

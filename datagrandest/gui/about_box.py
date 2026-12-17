@@ -10,7 +10,7 @@ from qgis.PyQt.QtWidgets import (
 )
 from qgis.PyQt.QtGui import QPixmap
 
-from datagrandest.utils.plugin_globals import PluginGlobals
+from ..utils.plugin_globals import PluginGlobals
 
 
 class AboutBox(QDialog):
@@ -45,7 +45,7 @@ class AboutBox(QDialog):
         self.textArea.setHtml(description1)
         self.textArea.append(description2)
         self.textArea.append(description3)
-        self.textArea.setFrameShape(QFrame.NoFrame)
+        self.textArea.setFrameShape(QFrame.Shape.NoFrame)
         mainLayout.addWidget(self.textArea)
 
         self.setModal(True)
